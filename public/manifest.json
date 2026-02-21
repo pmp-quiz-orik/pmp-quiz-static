@@ -1,0 +1,17 @@
+{
+  "name": "PMP Quiz Simulator",
+  "short_name": "PMP Quiz",
+  "description": "Free offline PMP exam simulator with 97 scenario-based questions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

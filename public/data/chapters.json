@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "governance-integration",
+    "name": "Governance & Integration",
+    "order": 1,
+    "questionCount": 11
+  },
+  {
+    "slug": "scope",
+    "name": "Scope Management",
+    "order": 2,
+    "questionCount": 11
+  },
+  {
+    "slug": "schedule",
+    "name": "Schedule Management",
+    "order": 3,
+    "questionCount": 11
+  },
+  {
+    "slug": "finance",
+    "name": "Finance & Cost Management",
+    "order": 4,
+    "questionCount": 11
+  },
+  {
+    "slug": "stakeholders",
+    "name": "Stakeholder Engagement",
+    "order": 5,
+    "questionCount": 11
+  },
+  {
+    "slug": "resources-team",
+    "name": "Resources & Team",
+    "order": 6,
+    "questionCount": 11
+  },
+  {
+    "slug": "risk",
+    "name": "Risk Management",
+    "order": 7,
+    "questionCount": 11
+  },
+  {
+    "slug": "quality",
+    "name": "Quality Management",
+    "order": 8,
+    "questionCount": 8
+  },
+  {
+    "slug": "procurement",
+    "name": "Procurement Management",
+    "order": 9,
+    "questionCount": 6
+  },
+  {
+    "slug": "closing-benefits",
+    "name": "Closing & Benefits Realization",
+    "order": 10,
+    "questionCount": 6
+  }
+]
