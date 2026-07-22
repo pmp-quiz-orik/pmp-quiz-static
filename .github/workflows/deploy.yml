@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Weekly redeploy so the GitHub Pages site stays active and does not
+  # get unpublished after long periods without a new deploy.
+  schedule:
+    - cron: "0 6 * * 1"
 
 permissions:
   contents: read
